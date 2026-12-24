@@ -15,7 +15,7 @@ Paul Warmuth</p>
 </p>
 <details open> 
   <summary><h2>About the book</summary>
-<a href="https://www.packtpub.com/en-us/product/mastering-stm32h5-first-edition/9781811049211">
+<a href="https://www.packtpub.com/en-us/product/mastering-stm32h5-first-edition-9781811049211">
 <img src="https://content.packt.com/B45184/cover_image_small.jpg" alt="Mastering STM32H5, First Edition" height="256px" align="right">
 </a>
 
