@@ -1,6 +1,6 @@
 <h1 align="center">
 Mastering STM32H5, First Edition</h1>
-<p align="center">This is the code repository for <a href ="https://www.packtpub.com/en-us/product/mastering-stm32h5-first-edition/9781811049211"> Mastering STM32H5, First Edition</a>, published by Packt.
+<p align="center">This is the code repository for <a href ="https://www.packtpub.com/en-us/product/mastering-stm32h5-first-edition-9781811049211"> Mastering STM32H5, First Edition</a>, published by Packt.
 </p>
 
 <h2 align="center">
@@ -123,9 +123,9 @@ _Paul Warmuth_ Paul Warmuth is an electrical engineer with a B.S. from the Unive
   <summary><h2>Other Related Books</h2></summary>
 <ul>
 
-  <li><a href="https://www.packtpub.com/en-us/product/zephyr-rtos-cookbook-first-edition/9781807429171">Zephyr RTOS Cookbook, First Edition</a></li>
+  <li><a href="https://www.packtpub.com/en-us/product/zephyr-rtos-cookbook-first-edition-9781807429171">Zephyr RTOS Cookbook, First Edition</a></li>
 
-  <li><a href="https://www.packtpub.com/en-us/product/hands-on-rtos-with-microcontrollers-second-edition/9781803237725">Hands-On RTOS with Microcontrollers, Second Edition</a></li>
+  <li><a href="https://www.packtpub.com/en-us/product/hands-on-rtos-with-microcontrollers-second-edition-9781803237725">Hands-On RTOS with Microcontrollers, Second Edition</a></li>
  
 </ul>
 
