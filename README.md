@@ -10,12 +10,6 @@ A Complete Hands-On Laboratory Series for the NUCLEO-H563ZI
 Paul Warmuth</p>
 
 <p align="center">
-   <a href="" alt="Discord" title="Learn more on the Discord server"><img width="32px" src="https://cliply.co/wp-content/uploads/2021/08/372108630_DISCORD_LOGO_400.gif"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://packt.link/free-ebook/9781811049211"><img width="32px" alt="Free PDF" title="Free PDF" src="https://cdn-icons-png.flaticon.com/512/4726/4726010.png"/></a>
- &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://packt.link/gbp/9781811049211"><img width="32px" alt="Graphic Bundle" title="Graphic Bundle" src="https://cdn-icons-png.flaticon.com/512/2659/2659360.png"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
    <a href="https://www.amazon.com/s?k=9781811049211&crid=1D5YE9ATWEM52&sprefix=9781811049211%2Caps%2C646"><img width="32px" alt="Amazon" title="Get your copy" src="https://cdn-icons-png.flaticon.com/512/15466/15466027.png"/></a>
   &#8287;&#8287;&#8287;&#8287;&#8287;
 </p>
@@ -109,6 +103,20 @@ To be filled
 _Paul Warmuth_ Paul Warmuth is an electrical engineer with a B.S. from the University of Minnesota and the author of the Embedded Mastery Series, published by Angry Pixie Electronics. His books explore microcontroller peripherals through laboratory exercises that progress toward integrated applications. He also develops Holarch, a browser-based model-based systems engineering application. His companion resources provide code listings, bench notes, silicon errata, and HAL workarounds to support readers working on hardware.
 
 
+
+</details>
+<details>
+  <summary><h2>License</h2></summary>
+
+  The original code in this repository is licensed under the MIT License (see LICENSE).
+
+  This repository also includes third-party components, which remain under their own licenses as stated in their source files:
+
+  - STMicroelectronics STM32CubeH5 HAL, CMSIS and device files
+  - Microsoft Azure RTOS ThreadX (now Eclipse ThreadX)
+  - STMicroelectronics TouchGFX
+
+  These third-party components are not covered by the MIT License. Their use is subject to the terms of their respective licenses.
 
 </details>
 <details> 
