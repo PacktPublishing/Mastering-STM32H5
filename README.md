@@ -128,9 +128,9 @@ The capstone stages run all peripherals concurrently under Azure RTOS ThreadX wi
 
 
 <details> 
-  <summary><h2>Get to know Authors</h2></summary>
+  <summary><h2>Get to know the Author</h2></summary>
 
-_Paul Warmuth_ Paul Warmuth is an electrical engineer with a B.S. from the University of Minnesota and the author of the Embedded Mastery Series, published by Angry Pixie Electronics. His books explore microcontroller peripherals through laboratory exercises that progress toward integrated applications. He also develops Holarch, a browser-based model-based systems engineering application. His companion resources provide code listings, bench notes, silicon errata, and HAL workarounds to support readers working on hardware.
+Paul Warmuth is an electrical engineer with a B.S. from the University of Minnesota and the author of the Embedded Mastery Series, published by Angry Pixie Electronics. His books explore microcontroller peripherals through laboratory exercises that progress toward integrated applications. He also develops Holarch, a browser-based model-based systems engineering application. His companion resources provide code listings, bench notes, silicon errata, and HAL workarounds to support readers working on hardware.
 
 
 
