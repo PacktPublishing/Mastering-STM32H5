@@ -19,10 +19,10 @@ Paul Warmuth</p>
 <img src="https://content.packt.com/B45184/cover_image_small.jpg" alt="Mastering STM32H5, First Edition" height="256px" align="right">
 </a>
 
-Mastering STM32H5 is the definitive hands-on laboratory series for the NUCLEO-H563ZI. Sixty progressive labs build a single CubeMX project from board bring-up through a fully concurrent ThreadX system with TouchGFX dashboard.
-Every peripheral is taught in polling, then interrupt, then DMA order — the same progression used in shipped products. Every lab ends with explicit pass/fail verification criteria so you know the code works before moving on.
-This volume covers I3C with Dynamic Address Assignment, CAN FD at automotive-grade timing, USB CDC/HID/MSC, Ethernet with IEEE 1588 PTP, OctoSPI execute-in-place, SHA-256 and ECDSA P-256 cryptographic acceleration, and full TrustZone Secure/Non-Secure partitioning.
-The capstone stages run all peripherals concurrently under Azure RTOS ThreadX with a 24-hour stability target and a live data TouchGFX dashboard.
+Mastering STM32H5 is the definitive hands-on laboratory series for the NUCLEO-H563ZI. Sixty-one progressive labs build a single CubeMX project from board bring-up through a fully concurrent ThreadX system with a TouchGFX dashboard.
+Every peripheral is taught in polling, then interrupt, then DMA order — the same progression used in shipped products. Every lab ends with explicit pass/fail verification criteria, so you know the code works before moving on.
+This volume covers I3C with Dynamic Address Assignment, CAN FD at automotive-grade timing, USB CDC/HID, Ethernet with SNTP time sync, OctoSPI execute-in-place, SHA-256 and ECDSA P-256 cryptographic acceleration, and full TrustZone Secure/Non-Secure partitioning.
+The capstone stages run all peripherals concurrently under Azure RTOS ThreadX with a 24-hour stability target and a TouchGFX dashboard displaying live data.
 *Email sign-up and proof of purchase required</details>
 <details open> 
   <summary><h2>Key Learnings</summary>
@@ -90,10 +90,40 @@ The capstone stages run all peripherals concurrently under Azure RTOS ThreadX wi
 </details>
 
 
-<details open> 
-  <summary><h2>Requirements for this book</summary>
-To be filled
-  </details>
+<details open>
+  <summary><h2>Requirements for this book</h2></summary>
+
+  This book is divided into 16 thematically grouped chapters. Each chapter builds on the previous one. Familiarity with GPDMA from *Chapter 3, GPDMA — General-Purpose DMA*, is assumed in every subsequent chapter, while the RTOS structure introduced in *Chapter 11, ThreadX RTOS Integration*, wraps all earlier peripheral work.
+
+  Within each chapter, the recommended learning approach is:
+
+  1. **Polling (blocking) first** — proves that the hardware works before adding complexity.
+  2. **Interrupt-driven next** — verifies your IRQ configuration and callback structure.
+  3. **DMA last** — introduces the production pattern and provides practical insight into the GPDMA architecture.
+
+  **External hardware:** Some chapters require simple external components, such as pull-up resistors, an SPI memory chip, or a CAN transceiver. Each chapter specifies its hardware requirements.
+
+  - Chapters 1–6 require only the NUCLEO-H563ZI board and jumper wires, using the STM32 internal pull-ups for I2C.
+  - Chapter 7 (I3C) requires a second NUCLEO-H563ZI board to act as the bus target.
+  - The board schematic is available from ST at [NUCLEO-H563ZI Board Schematic](https://www.st.com/resource/en/schematic_pack/mb1404-h563zi-c01-schematic.pdf). Consult it to verify pin assignments, solder bridge defaults, and connector pinouts.
+  - *Appendix A* lists all required hardware items and identifies the chapter where each is first needed. The *Technical requirements* section of each chapter also lists its specific requirements.
+
+  **Software requirements:** The software used throughout the book includes:
+
+  - STM32CubeIDE (which includes STM32CubeMX)
+  - STM32CubeProgrammer
+  - A serial terminal
+
+  These tools are available for Windows, macOS, and Linux.
+
+  **Windows-only tools:** Two tools require a Windows environment:
+
+  - TraceX — used in Chapters 11 and 15.
+  - TouchGFX Designer — used in Chapter 16.
+
+  If you use macOS or Linux, arrange access to a Windows environment before reaching these chapters' practical exercises.
+
+</details>
     
 
 
