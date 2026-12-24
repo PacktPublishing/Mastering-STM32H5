@@ -69,7 +69,7 @@ The capstone stages run all peripherals concurrently under Azure RTOS ThreadX wi
 
   <li>CAN FD (FDCAN)</li>
 
-  <li>USB Full-Speed and UCPD</li>
+  <li>USB Full-Speed</li>
 
   <li>Analog Peripherals</li>
 
