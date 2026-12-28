@@ -1,0 +1,7 @@
+# --- Listing 1 ---
+S13.5 BKPSRAM boot count: prev=0 (magic=0x00000000) -> now=1  [press B2 to increment across reset]
+S13.5 OTP @ 0x08FFF000: read via STM32CubeProgrammer Option Bytes tab (runtime read deferred to keep this lab safe to re-run)
+S13.5 BKPSRAM + OTP: PASS
+
+# --- Listing 2 ---
+S13.5 BKPSRAM boot count: prev=1 (magic=0xC0DEC0DE) -> now=2  [press B2 to increment across reset]

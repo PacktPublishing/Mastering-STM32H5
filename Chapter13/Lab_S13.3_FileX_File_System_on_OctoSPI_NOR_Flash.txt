@@ -1,0 +1,6 @@
+# --- Listing 1 ---
+S13.3 fx_media_format: OK
+S13.3 fx_media_open:   OK
+S13.3 log.txt write:   OK (n=16)
+S13.3 log.txt read:    'Boot tick=8714' (br=16)
+S13.3 throughput:      PASS  64 KB in 999 ms (~65 KB/s)

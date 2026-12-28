@@ -1,0 +1,17 @@
+# --- Listing 1 ---
+       notch
+        ___∪___
+   1   │       │   8
+       │       │
+   2   │       │   7
+       │       │
+   3   │       │   6
+       │       │
+   4   │_______│   5
+
+# --- Listing 2 ---
+W25Q JEDEC ID:           PASS  rx=EF 40 18  (Chapter 13.1 verifies)
+WRMR<-0x40 RDMR->0x40  OK
+WRMR<-0x00 RDMR->0x00  OK
+WRMR<-0x80 RDMR->0x80  OK
+23LC512 walking-pattern: PASS (0 errors over 64 KB)

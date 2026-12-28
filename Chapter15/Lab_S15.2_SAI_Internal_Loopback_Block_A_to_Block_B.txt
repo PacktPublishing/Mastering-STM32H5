@@ -1,0 +1,8 @@
+# --- Listing 1 ---
+After GCR/FRCR/SLOTR patch: GCR=0x10  FRCR_A=0x00050F1F SLOTR_A=0xFFFF0100
+                                       FRCR_B=0x00050F1F SLOTR_B=0xFFFF0100
+SAI start: TX st=0 RX st=0
+Callbacks: TxCplt=64 RxCplt=64  TxErr=0 RxErr=0  lastErr=0x0
+S15.2 RX snapshot: nonzero=196/200  range=[-24576, 24576]
+TX first 8:      0      0   1543   1543   3080   3080   4605   4605
+RX first 8:  -1543  -1543      0      0   1543   1543   3080   3080

@@ -1,0 +1,2 @@
+# --- Listing 1 ---
+GETPID submit rc=0x00 done=1  result: 02 08 13 81 00 00  expect: 02 08 13 81 00 00  match=Y
